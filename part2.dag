@@ -1,0 +1,6 @@
+JOB diff mdiff.sub
+JOB backgrounfix mbg.sub
+SCRIPT PRE diff /mnt/dagman_demo/Ktutorial/overlaps.sh
+SCRIPT PRE backgrounfix /mnt/dagman_demo/Ktutorial/model.sh
+SCRIPT POST backgrounfix /mnt/dagman_demo/Ktutorial/final.sh
+PARENT diff CHILD backgrounfix

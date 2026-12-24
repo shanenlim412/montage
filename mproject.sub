@@ -1,0 +1,12 @@
+universe              = vanilla
+executable            = /mnt/dagman_demo/Montage/bin/mProject
+initialdir            = /mnt/dagman_demo/Ktutorial
+arguments             = "Kimages/$(name).fits Kprojdir_condor/$(name).fits Ktemplate.hdr"
+should_transfer_files = NO
+output                = logs/proj_$(Process).out
+error                 = logs/proj_$(Process).err
+log                   = logs/mproject.log
+request_cpus          = 1
+request_memory        = 512MB
+request_disk          = 100MB
+queue name from images.list

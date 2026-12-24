@@ -1,0 +1,12 @@
+universe              = vanilla
+executable            = /mnt/dagman_demo/Montage/bin/mBackground
+initialdir            = /mnt/dagman_demo/Ktutorial/Kprojdir_condor
+arguments             = "-t $(name).fits ../corrdir_condor/$(name).fits ../images_condor.tbl ../corrections_condor.tbl"
+should_transfer_files = NO
+output                = ../logs/bg_$(Process).out
+error                 = ../logs/bg_$(Process).err
+log                   = ../logs/mbg.log
+request_cpus          = 1
+request_memory        = 512MB
+request_disk          = 100MB
+queue name from images.list

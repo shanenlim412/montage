@@ -1,0 +1,3 @@
+JOB project mproject.sub
+SCRIPT PRE project /mnt/dagman_demo/Ktutorial/prep.sh
+SCRIPT POST project /mnt/dagman_demo/Ktutorial/merge.sh

@@ -1,0 +1,12 @@
+universe              = vanilla
+executable            = /mnt/dagman_demo/Montage/bin/mDiff
+initialdir            = /mnt/dagman_demo/Ktutorial/Kprojdir_condor
+arguments             = "$(p1) $(p2) ../diffdir_condor/$(d) ../Ktemplate.hdr"
+should_transfer_files = NO
+output                = ../logs/diff_$(Process).out
+error                 = ../logs/diff_$(Process).err
+log                   = ../logs/mdiff.log
+request_cpus          = 1
+request_memory        = 512MB
+request_disk          = 100MB
+queue p1,p2,d from diffs.list
